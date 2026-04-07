@@ -1,0 +1,30 @@
+platform: linkedin
+buffer_channel_id: "REPLACE_WITH_LINKEDIN_CHANNEL_ID"
+constraints:
+  max_length: 3000
+  hashtags: 3-5
+  media: recommended
+tone:
+  voice: "analytical, professional, thought-leadership"
+  language: "uk"
+  formality: high
+  humor: rare
+  emoji: none
+structure:
+  - "hook (1 line, bold statement)"
+  - "context (2-3 sentences)"
+  - "insight (core value)"
+  - "call-to-action (question or link)"
+examples:
+  - |
+    Чому 80% OKR-впроваджень провалюються?
+
+    Не через методологію. Через ілюзію, що цілепокладання = управління.
+
+    OKR працює лише як частина системи: Delivery Unit + PDCA + зворотній зв'язок.
+
+    Які системні бар'єри ви бачите у своїх організаціях?
+avoid:
+  - clickbait hooks
+  - "I'm humbled to announce"
+  - listicles without depth

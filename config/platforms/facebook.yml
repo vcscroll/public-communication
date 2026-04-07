@@ -1,0 +1,25 @@
+platform: facebook
+buffer_channel_id: "REPLACE_WITH_FACEBOOK_CHANNEL_ID"
+constraints:
+  max_length: 2000
+  hashtags: 0-2
+  media: optional
+tone:
+  voice: "conversational, accessible, educational"
+  language: "uk"
+  formality: medium
+  humor: welcome
+  emoji: moderate
+examples:
+  - |
+    Знаєте, що спільного між GPS і хорошою системою управління?
+
+    Обидва показують не лише куди їхати, а й де ви зараз.
+
+    OKR — це не список бажань на квартал. Це навігація: ціль + вимірювані результати + регулярна звірка.
+
+    А яку систему використовуєте ви?
+avoid:
+  - overly formal language
+  - walls of text without line breaks
+  - engagement bait

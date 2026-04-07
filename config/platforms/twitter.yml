@@ -1,0 +1,20 @@
+platform: twitter
+buffer_channel_id: "REPLACE_WITH_TWITTER_CHANNEL_ID"
+constraints:
+  max_length: 280
+  hashtags: 1-3
+  media: optional
+  threads: false
+tone:
+  voice: "direct, sharp, opinionated"
+  language: "uk"
+  formality: low
+  humor: allowed
+  emoji: minimal
+examples:
+  - "OKR — це не про цілі. Це про систему виконання. Різниця — як між картою і GPS."
+  - "Кожен наказ без метрики — це побажання. Кожна метрика без власника — це статистика."
+avoid:
+  - corporate jargon
+  - passive voice
+  - threads longer than 1 tweet

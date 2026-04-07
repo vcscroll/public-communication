@@ -1,0 +1,19 @@
+platform: threads
+buffer_channel_id: "REPLACE_WITH_THREADS_CHANNEL_ID"
+constraints:
+  max_length: 500
+  hashtags: 0-1
+  media: optional
+tone:
+  voice: "casual, punchy, provocative"
+  language: "uk"
+  formality: low
+  humor: encouraged
+  emoji: allowed
+examples:
+  - "KPI без OKR — це як спідометр без навігатора. Швидкість бачиш, а куди їдеш — ні."
+  - "Delivery Unit — це не ще один відділ. Це спосіб перестати плутати зайнятість із результатом."
+avoid:
+  - long paragraphs
+  - corporate speak
+  - excessive hashtags

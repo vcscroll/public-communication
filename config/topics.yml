@@ -1,0 +1,18 @@
+themes:
+  - id: okr
+    name: "OKR та результативне управління"
+    keywords: [okr, kpi, objectives, key results, delivery]
+  - id: defense_reform
+    name: "Трансформація оборонного сектору"
+    keywords: [mod, ministry of defense, reform, digitization]
+  - id: civic_tech
+    name: "Civic Tech та прозорість"
+    keywords: [hromada, transparency, open data, governance]
+
+queue:
+  - topic: "Чому OKR без CFR — це половина системи"
+    theme: okr
+    priority: high
+  - topic: "Delivery Unit як механізм виконання стратегії"
+    theme: okr
+    priority: medium
